@@ -27,3 +27,22 @@ Quote the amount with its required action and expiry date, and note provider ter
 ## Sitemap
 
 - https://superpatch.mybonus.ca/sitemap.xml
+
+## Product pages (15) and membership page, each in 31 languages
+
+- [Liberty](https://superpatch.mybonus.ca/liberty/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/liberty/
+- [Freedom](https://superpatch.mybonus.ca/freedom/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/freedom/
+- [REM](https://superpatch.mybonus.ca/rem/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/rem/
+- [Peace](https://superpatch.mybonus.ca/peace/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/peace/
+- [Focus](https://superpatch.mybonus.ca/focus/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/focus/
+- [Victory](https://superpatch.mybonus.ca/victory/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/victory/
+- [Defend](https://superpatch.mybonus.ca/defend/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/defend/
+- [Ignite](https://superpatch.mybonus.ca/ignite/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/ignite/
+- [Joy](https://superpatch.mybonus.ca/joy/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/joy/
+- [Kick It](https://superpatch.mybonus.ca/kick-it/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/kick-it/
+- [Assure](https://superpatch.mybonus.ca/assure/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/assure/
+- [Boost](https://superpatch.mybonus.ca/boost/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/boost/
+- [Lumi](https://superpatch.mybonus.ca/lumi/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/lumi/
+- [Rocket](https://superpatch.mybonus.ca/rocket/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/rocket/
+- [Zen](https://superpatch.mybonus.ca/zen/): detailed guide, wearing moments, pairings and FAQs. Other languages: https://superpatch.mybonus.ca/<lang>/zen/
+- [Become a member](https://superpatch.mybonus.ca/join/): how Independent Associate membership and commissions work, with income disclaimer. Other languages: https://superpatch.mybonus.ca/<lang>/join/
