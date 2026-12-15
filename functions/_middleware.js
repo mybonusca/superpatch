@@ -243,7 +243,6 @@ export async function onRequest(context) {
     ["🚐 " + nav[6], "https://tours.mybonus.ca" + sub + "/", ""],
     ["✈️ " + nav[7], "https://travel.mybonus.ca" + sub + "/", ""],
     ["🩹 Super Patch", "https://superpatch.mybonus.ca" + sub + "/", ""],
-    ["Vape (19+)", "https://vape.mybonus.ca" + sub + "/", ""],
     ["📰 " + nav[11], "https://mybonus.ca/articles/", ""],
   ];
   const topNav = `<nav data-mb-topnav aria-label="MyBonus categories" style="position:sticky;top:0;z-index:9997;background:#7A0013;display:flex;gap:6px;align-items:center;overflow-x:auto;white-space:nowrap;padding:8px 10px;scrollbar-width:none;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">`
